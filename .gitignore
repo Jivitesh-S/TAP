@@ -1,0 +1,24 @@
+# Compiled files
+*.out
+*.exe
+*.o
+*.obj
+
+# Build folders
+build/
+bin/
+
+# VS Code settings (ignore optional)
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# ESP / Arduino files
+*.elf
+*.bin
+*.map
