@@ -196,7 +196,3 @@ Use placeholders before pushing.
 
 ---
 
-## 👨‍💻 Author
-
-**Your Name**
-GitHub: https://github.com/your-username
